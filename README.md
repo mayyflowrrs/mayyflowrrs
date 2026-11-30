@@ -11,7 +11,7 @@
 
 <!-- TOP BANNER -->
 
-<img src="YOUR_BANNER.gif" width="720">
+<img src="fear-is-the-best-kind-of-investment-because-with-fear-you-control-everyone-and-t-glitter (1).gif" width="720">
 
 <br>
 
