@@ -73,7 +73,8 @@
 
 This is the account I use for all of my MCYT skins 
 
-( Execpt Parrot, seperate account for those! ; @cParrotx2 )
+( Execpt Parrot, seperate account for those! ;
+<a href="https://github.com/cParrotx2">@cParrotx2</a>)
 
 Also used to follow people whose skins I like,
 or people who follow me first!
