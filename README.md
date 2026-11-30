@@ -7,11 +7,6 @@
 
 <p>𓆩　✦　୨୧　✦　𓆪</p>
 
-<br>
-
-<img src="pony-town-PARROT !! s-ata - W2I--dance move 2-blinking-padded-ponyplush-16x.gif" width="120">
-
-<br>
 
 <img src="fear-is-the-best-kind-of-investment-because-with-fear-you-control-everyone-and-t-glitter (1).gif" width="720">
 
@@ -105,7 +100,7 @@ No pressure to follow back, I just like your skin.
 
 <!-- EXTRA DECORATION -->
 
-<img src="image_2026-11-29_230752170.png" width="110">
+<img src="pony-town-PARROT !! s-ata - W2I--dance move 2-blinking-padded-ponyplush-16x.gif" width="110">
 &nbsp;
 
 <br>
