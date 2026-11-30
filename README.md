@@ -9,7 +9,9 @@
 
 <br>
 
-<!-- TOP BANNER -->
+<img src="pony-town-PARROT !! s-ata - W2I--dance move 2-blinking-padded-ponyplush-16x.gif" width="120">
+
+<br>
 
 <img src="fear-is-the-best-kind-of-investment-because-with-fear-you-control-everyone-and-t-glitter (1).gif" width="720">
 
