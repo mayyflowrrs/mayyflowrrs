@@ -8,7 +8,7 @@
 <p>𓆩　✦　୨୧　✦　𓆪</p>
 
 
-<img src="fear-is-the-best-kind-of-investment-because-with-fear-you-control-everyone-and-t-glitter (1).gif" width="720">
+<img src="i-don-t-read-it-s-true-glitter.gif" width="520">
 
 <br>
 
