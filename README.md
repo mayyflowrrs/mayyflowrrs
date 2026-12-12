@@ -18,7 +18,7 @@
 
 <!-- MAIN IMAGE -->
 
-<img src="image_2026-08-31_034340535.png" width="320">
+<img src="image_2026-12-11_173146653-ezgif.com-remove-background.png" width="320">
 
 <br>
 <br>
@@ -59,11 +59,11 @@
 </p>
 
 <br>
-<img src="tumblr_2364c2dfb28fdafc64b9b75e6c9b707c_c6ae9154_100.gif" width="100">
+<img src="image_2026-12-11_173841519.png" width="100">
 &nbsp;
-<img src="tumblr_34417d47010b929f4c0e6325ff5afdc6_25a0d520_250.webp" width="100">
+<img src="mapicc-mapic.gif" width="100">
 &nbsp;
-<img src="tumblr_b0c6eb0470833213d48d3c81762fe286_e2a03bc4_100.webp" width="100">
+<img src="tumblr_11a35d53aedaced7501c21c0ab1433f3_5ee97937_250.gif" width="100">
 
 <br>
 <br>
@@ -131,7 +131,7 @@ No pressure to follow back, I just like your skin.
 
 <!-- BOTTOM IMAGE -->
 
-<img src="image_2026-08-31_033523056.png" width="250">
+<img src="image_2026-12-11_173014295-ezgif.com-remove-background.png" width="250">
 
 thank you for stopping by ♡
 
